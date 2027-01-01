@@ -24,6 +24,10 @@ Captured and analyzed network traffic to investigate network activity and recons
 - Examined browsing and download activity.
 - Identified the limitations of encrypted traffic.
 
+## Project Report
+
+[View Full Project Report (PDF)](Network_Forensics_Report.pdf)
+
 ## Team Members
 - [Maysa AlHomaizi](https://github.com/maysaalh)
 - [Wafaa Alajmi](https://github.com/Wafaa-Alajmi-coder)

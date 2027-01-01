@@ -26,7 +26,7 @@ Captured and analyzed network traffic to investigate network activity and recons
 
 ## Project Report
 
-[View Full Project Report (PDF)](Network_Forensics_Report.pdf)
+[View Full Network Forensics Report (PDF)](Network_Forensics_Report.pdf)
 
 ## Team Members
 - [Maysa AlHomaizi](https://github.com/maysaalh)
